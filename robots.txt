@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://poplanguage-studio.github.io/kanjipop-website/sitemap.xml
+Sitemap: https://poplanguagestudio.com/sitemap.xml

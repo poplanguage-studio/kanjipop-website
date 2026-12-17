@@ -1,6 +1,6 @@
 # kanjipop-website
 
-Website for the KanjiPop app: https://poplanguage-studio.github.io/kanjipop-website/
+Website for the KanjiPop app: https://poplanguagestudio.com/
 
 Plain HTML, CSS and a small script. There is nothing to install or build.
 
@@ -12,7 +12,7 @@ In this folder, run `python -m http.server 8417`, then open http://127.0.0.1:841
 
 GitHub Pages serves the `main` branch from the root folder. Push to `main` and the site updates in a minute or two.
 
-Moving to another address? Replace `https://poplanguage-studio.github.io/kanjipop-website` in every `index.html`, `sitemap.xml` and `robots.txt`, and the two `/kanjipop-website/` paths in `404.html`.
+The custom domain is set in `CNAME`. Moving to another address? Replace `https://poplanguagestudio.com` in every `index.html`, `sitemap.xml` and `robots.txt`, and update `CNAME`.
 
 ## After publishing
 
